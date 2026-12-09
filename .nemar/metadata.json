@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Chongwen Zuo": {
+      "orcid": "0000-0003-4500-9685"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.28740260.v3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-05767-2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001372",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001372",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "8.17 GB (237 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "A large, standardized EEG dataset of lower-limb motor imagery recorded from 30 knee pain patients across multiple sessions (118 session recordings in this release, 500 Hz, 32-channel 10-10 layout). It addresses a gap in clinical brain-computer interface research and shows that motor imagery capability is preserved despite chronic knee pain. The associated publication proposes an Optimal Time-Frequency Window Riemannian Geometric Distance classifier that outperforms CSP+LDA, FBCSP+SVM and EEGNet. This BIDS release converts the upstream figshare record.",
+  "methods_description": "EEG was recorded at 500 Hz with a 32-channel 10-10 cap plus two EOG channels while knee pain patients performed left- and right-leg motor imagery with rest periods. Event codes are stored in row 33 of each recording matrix. The upstream preprocessing pipeline used a 2-45 Hz band-pass and a 50 Hz notch filter; no filtering was applied in this conversion.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "knee pain"
+    },
+    {
+      "term": "lower limb"
+    },
+    {
+      "term": "Riemannian geometry classification"
+    },
+    {
+      "term": "rehabilitation"
+    }
+  ],
+  "source_hash": "ed84c651aa106e49de1c222029e23496126df421e68e90c517bbf02ea9589428"
+}

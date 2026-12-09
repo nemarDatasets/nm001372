@@ -1,0 +1,51 @@
+# Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients. This deposit contains 30 participant(s); 5 session label(s); 118 EEG recording(s); task(s): mi. Source record: https://doi.org/10.6084/m9.figshare.28740260.
+Description of the upstream record (as written by its authors; it describes the whole upstream record, not only the files in this release): We present the first large-scale, standardized EEG dataset (30 patients, 150 sessions, 15,000 trials) specifically designed for lower-limb motor imagery (MI) in knee pain patients, addressing a critical gap in clinical BCI research. Chronic knee pain alters cortical plasticity, yet our data demonstrate preserved MI capability in patients—a finding with direct implications for rehabilitation BCI development. Our proposed Optimal Time-Frequency Window Riemannian Geometric Distance (OTFWRGD) algorithm achieves 86.41% classification accuracy , significantly outperforming traditional methods (CSP+LDA: 51.43%; FBCSP+SVM: 55.71%; EEGNet: 76.21%). The dataset adheres to EEG-BIDS standards and is fully accessible via Figshare, including raw/preprocessed EEG, stimuli, and analysis code.
+
+This BIDS-EEG dataset contains 118 recordings from 30 subject labels, 38.08 h of data in total (measured from the converted files).
+
+
+## Citation and contact
+
+Chongwen Zuo. "Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients". https://doi.org/10.6084/m9.figshare.28740260. This deposit is a BIDS conversion of that release (arrays rewritten as BrainVision float32 or BDF; see What was converted).
+
+## Source
+Upstream record: Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients, https://doi.org/10.6084/m9.figshare.28740260.v3 (CC-BY-4.0), retrieved 2026-12-09.
+Associated publication: https://doi.org/10.1038/s41597-025-05767-2
+Participant count: the 30 subject labels come from the upstream file and folder names; no mapping of labels to participants was added or inferred.
+
+## What was converted
+- 118 upstream file(s) (118 .mat), each holding one numeric matrix whose channel names, unit and sampling rate are stated in the upstream channels.tsv sidecar (an extra row, where present, holds event codes as the upstream README states), were read with scipy / h5py / numpy and written as BrainVision files (`.vhdr/.vmrk/.eeg`, IEEE float32); the first and the last 30 000 samples of every recording agree with the source to float32 precision (largest relative difference 3.3e-08). Sampling rate(s) in this release: 500 Hz. Subject, session, task and run labels come from the upstream file and folder names.
+- Basis of the events (113 recording(s)): row 33 of the matrix `EEG`, which the upstream README describes as 'Row 33: Event labels'; trial_type = the integer code at the first sample of each non-zero run.
+- Basis of the events (5 recording(s)): row 33 of the matrix `data`, which the upstream README describes as 'Row 33: Event labels'; trial_type = the integer code at the first sample of each non-zero run.
+- Basis of the sampling rate (118 recording(s)): sampling_frequency column of the upstream record-level sidecar Task-motor-imagery_channels.tsv (500 Hz).
+- Basis of the channel names (118 recording(s)): name column of the upstream record-level sidecar Task-motor-imagery_channels.tsv (same order as the upstream ZhenTec-10-10-Cap32.locs).
+- Basis of the unit (118 recording(s)): units column of the upstream record-level sidecar Task-motor-imagery_channels.tsv (uV).
+- No filtering, resampling, re-referencing or rescaling was applied here beyond the value-preserving change of the unit to the one the writer stores. Channels typed other than EEG (from the type column of the upstream sidecar): HEOL (EOG), HEOR (EOG).
+- 35400 event markers/labels stored in the source files are written to `events.tsv` and the annotations. Their values are the codes stored in the files; what each code means is described in the upstream record or its publication, not in the files.
+
+## What was left out
+Not included: 14 .m file(s); 5 .json file(s); 4 .jpg file(s); 3 .xlsx file(s); 3 .png file(s); 2 .tsv file(s); 2 .mp4 file(s); 1 .md file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Notes on the upstream documentation
+- Scope: the record's description speaks of 30 patients and 150 sessions; version v3 of the record holds 118 raw session files (`sub-XX_ses-YY_task-MI.mat`) from 30 subjects, and all 118 are converted here. The record does not say why the other sessions are absent.
+- Raw versus processed: the upstream README lists the session files converted here under `sourcedata/` as raw EEG data and lists 30 files `subXX_task-MI_eeg-extraction.mat` under `derivatives/` as preprocessed EEG (epochs, time points x 30 channels x trials); those derivative files are not included. The upstream `Task-motor-imagery_eeg.json` lists software filters (2 Hz high-pass, 45 Hz low-pass, 50 Hz notch) and the upstream `dataset_description.json` describes a preprocessing pipeline (PreProcess.m, 2-45 Hz band-pass and 50 Hz notch filter); no filtering was applied in this conversion.
+- Event codes: `events.tsv` keeps the integer codes of row 33 (2, 3, 4, 5, 6) as `trial_type`, because the two upstream descriptions of these codes disagree: the upstream README maps 2 and 3 to the start and end of left-leg motor imagery, 4 to rest, and 5 and 6 to the start and end of right-leg motor imagery, while the upstream `Task-motor-imagery_events.json` maps 2 and 3 to right-leg and 5 and 6 to left-leg motor imagery. The upstream per-session `*_events.tsv` files were not carried over.
+- Reference: the upstream `dataset_description.json` names A1 as the EEG reference and the upstream `Task-motor-imagery_eeg.json` names Cz, so no reference is stated in this dataset's sidecars.
+- Licence: the upstream README.md says the data are released under CC0; the licence of the record itself (figshare / DataCite rights of version v3) is CC-BY-4.0, which is the licence used here.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars; signal values were carried over as described in What was converted. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-09)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: This study and experiment were approved by the Ethics Committee of Air Force Medical Center (approval number: 2024-06-PJ01). (europepmc:PMC12368069 (doi:10.1038/s41597-025-05767-2)).
+
+## At a glance
+
+- 30 participant(s); 5 session(s); 118 EEG recording(s); task(s): mi; device (sidecar): n/a; sampling 500.0 Hz (values carried over as described in What was converted).

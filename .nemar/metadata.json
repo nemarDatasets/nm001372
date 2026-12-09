@@ -1,11 +1,56 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Lower-limb motor imagery in knee-pain patients: raw 32-channel EEG, 118 sessions from 30 participants",
+  "description": "Raw 32-channel scalp EEG (30 EEG and 2 EOG channels, 500 Hz) from 30 patients with knee pain performing left- and right-leg motor imagery in a brain-computer interface paradigm. The dataset comprises 118 continuous session recordings (about 38 hours in total), with up to five sessions per patient, converted to BrainVision format from a Figshare source record. It supports the development and evaluation of motor imagery classification for BCI use in clinical populations.",
+  "methods_description": "EEG was recorded with a ZhenTec NT1 wireless system (30 EEG and 2 EOG channels, 500 Hz) during a left/right leg motor imagery BCI task. According to the associated publication, electrodes were referenced to CPz with ground at FPz, and acquisition used a 0.5-80 Hz band-pass and a 50 Hz notch filter. Each session was a single continuous recording of 18 to 27 minutes with integer event codes marking trials.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Chongwen Zuo": {
       "orcid": "0000-0003-4500-9685"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "knee pain"
+    },
+    {
+      "term": "lower limb"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Imagination",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007098"
+    },
+    {
+      "term": "Arthralgia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018771"
+    },
+    {
+      "term": "clinical population"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.28740260.v3",
@@ -28,14 +73,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "8.17 GB (237 files)"
   ],
@@ -47,30 +89,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "A large, standardized EEG dataset of lower-limb motor imagery recorded from 30 knee pain patients across multiple sessions (118 session recordings in this release, 500 Hz, 32-channel 10-10 layout). It addresses a gap in clinical brain-computer interface research and shows that motor imagery capability is preserved despite chronic knee pain. The associated publication proposes an Optimal Time-Frequency Window Riemannian Geometric Distance classifier that outperforms CSP+LDA, FBCSP+SVM and EEGNet. This BIDS release converts the upstream figshare record.",
-  "methods_description": "EEG was recorded at 500 Hz with a 32-channel 10-10 cap plus two EOG channels while knee pain patients performed left- and right-leg motor imagery with rest periods. Event codes are stored in row 33 of each recording matrix. The upstream preprocessing pipeline used a 2-45 Hz band-pass and a 50 Hz notch filter; no filtering was applied in this conversion.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "knee pain"
-    },
-    {
-      "term": "lower limb"
-    },
-    {
-      "term": "Riemannian geometry classification"
-    },
-    {
-      "term": "rehabilitation"
-    }
-  ],
-  "source_hash": "ed84c651aa106e49de1c222029e23496126df421e68e90c517bbf02ea9589428"
+  "source_hash": "e7316130bedc64dcabad9d049a07f6812468908489e26c00ba38501ec9e8c9fc"
 }

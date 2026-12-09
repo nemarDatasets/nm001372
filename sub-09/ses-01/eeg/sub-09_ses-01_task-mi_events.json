@@ -11,9 +11,9 @@
         "Description": "The event onset time in number of sampling points.First sample is 0."
     },
     "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
+        "Description": "Index assigned when the event codes were read (1 to 5 for codes 2 to 6); the stored event code is in trial_type."
     },
     "trial_type": {
-        "Description": "The type, category, or name of the event."
+        "Description": "Integer event code from row 33 of the source matrix ('Row 33: Event labels'). The upstream README and the upstream Task-motor-imagery_events.json give opposite left/right meanings for codes 2/3 and 5/6; see README."
     }
 }

@@ -1,3 +1,10 @@
+1.0.2 2026-12-09
+  - Name and README title now say what the dataset contains (raw 32-channel EEG, 118 sessions of 30 knee-pain patients doing lower-limb motor imagery); the source record title, creator and version DOI are kept in the README Source and Citation sections and in HowToAcknowledge.
+  - README rewritten around the converted and omitted files, participants and sessions (118 of the 150 sessions the publication describes), and the upstream contradictions (filtering, left/right meaning of codes, reference A1 vs Cz vs CPz, the record README's licence statement vs the registered licence), now also citing the publication's own statements.
+  - SourceDatasets URL now points to version 3 of the record; the publication was checked to cite that exact version.
+  - events.json (118 files): `value` described as an index (the stored code is in `trial_type`), not as the event code.
+  - Version in dataset_description.json set to 1.0.2.
+
 1.0.1 2026-12-09
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

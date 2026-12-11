@@ -1,3 +1,7 @@
+1.0.3 2026-12-11
+  - Restored Name in dataset_description.json and README heading to exact published Figshare v3 / DataCite dataset title.
+  - Added git-tracked 4-file sanitized derivatives/neuralreport/ quality-control report and .gitattributes non-annex text/HTML rules.
+
 1.0.2 2026-12-09
   - Name and README title now say what the dataset contains (raw 32-channel EEG, 118 sessions of 30 knee-pain patients doing lower-limb motor imagery); the source record title, creator and version DOI are kept in the README Source and Citation sections and in HowToAcknowledge.
   - README rewritten around the converted and omitted files, participants and sessions (118 of the 150 sessions the publication describes), and the upstream contradictions (filtering, left/right meaning of codes, reference A1 vs Cz vs CPz, the record README's licence statement vs the registered licence), now also citing the publication's own statements.

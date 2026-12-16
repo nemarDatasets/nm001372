@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients",
-  "description": "EEG recorded from 30 patients with knee joint pain performing left- and right-leg motor imagery in a brain-computer interface paradigm. The dataset contains 118 continuous session recordings (about 38 hours in total) acquired with a 30-channel EEG and 2-channel EOG wireless system at 500 Hz, converted to BIDS/BrainVision format from the source Figshare record. No additional filtering, re-referencing, resampling or epoching was applied in the conversion. It supports development and evaluation of lower-limb motor imagery BCI classification methods for patient populations. Upstream documentation is inconsistent on event-code laterality, reference electrode and filter settings; event codes (2-6) are therefore kept as integers. See the README for details.",
-  "methods_description": "EEG was acquired with a ZhenTec NT1 wireless system (30 EEG and 2 EOG channels, 500 Hz) while patients performed left- and right-leg motor imagery, with up to five sessions per patient. Event codes were taken from row 33 of the source matrices. The recordings were converted without additional filtering, re-referencing, resampling or epoching.",
+  "description": "Raw scalp EEG recorded from 30 patients with knee pain performing left- and right-leg motor imagery in a brain-computer interface paradigm. The dataset contains 118 continuous session recordings (about 38 hours in total) acquired with a 30-channel EEG and 2-channel EOG wireless system at 500 Hz. It supports development and evaluation of lower-limb motor imagery BCI classification methods for clinical populations.",
+  "methods_description": "EEG was acquired with a ZhenTec NT1 wireless system (30 EEG and 2 EOG channels, 500 Hz) during a leg motor imagery BCI paradigm, with up to five sessions per patient. Electrodes were referenced to CPz with ground at FPz. Source MATLAB matrices were converted to BrainVision format without further filtering, re-referencing, resampling or epoching.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,26 +22,30 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "knee pain"
-    },
-    {
       "term": "lower limb"
     },
     {
-      "term": "patients"
-    },
-    {
-      "term": "classification"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "knee pain"
     },
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Imagination",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
+    },
+    {
+      "term": "Lower Extremity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D035002"
+    },
+    {
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
     }
   ],
   "related_identifiers": [
@@ -84,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "09b1b0a9e813e55adb01f30f569aa4f9e28707dfe579e8c68b42e8f2134c4298"
+  "source_hash": "c571a6571bf8415c1c9401443346f64ad1c17e2960d0c142665b88b7f8781aca"
 }

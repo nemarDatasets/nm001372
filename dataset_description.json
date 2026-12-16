@@ -21,5 +21,6 @@
     "This study and experiment were approved by the Ethics Committee of Air Force Medical Center (approval number: 2024-06-PJ01)."
   ],
   "Version": "1.0.4",
-  "HowToAcknowledge": "Please cite the source record (Zuo, 2025, 'Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients', Figshare, doi:10.6084/m9.figshare.28740260.v3) and the publication Zuo et al. (2025), Scientific Data 12:1451, doi:10.1038/s41597-025-05767-2."
+  "HowToAcknowledge": "Please cite the source record (Zuo, 2025, 'Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients', Figshare, doi:10.6084/m9.figshare.28740260.v3) and the publication Zuo et al. (2025), Scientific Data 12:1451, doi:10.1038/s41597-025-05767-2.",
+  "DatasetDOI": "10.82901/nemar.nm001372"
 }
